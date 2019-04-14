@@ -1,4 +1,5 @@
 Here, you'll find IDs for all the different categories.
+
 | ID | Name                                    | 
 |----|-----------------------------------------| 
 | 9  | "General Knowledge"                     | 
